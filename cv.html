@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Personalised CV</title>
+  <link rel="icon" type="image/jpeg" href="assets/img/bruh.jpg" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <div id="siteHeaderMount"></div>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">Curriculum Vitae</p>
+      <h1>not a name | Probably a Software Developer (Placeholder Profile)</h1>
+      <p>
+        Email: definitely-not-real@email.com | Phone: +61 4XX XXX XXX | LinkedIn: linkedin.com/in/not-a-real-profile
+      </p>
+    </section>
+
+    <section class="cv-grid profile-layout content-block">
+      <aside>
+        <img class="profile-photo" src="assets/img/bruh.jpg" alt="Playful profile portrait" />
+        <div class="tag-row" aria-label="Key strengths">
+          <span class="tag">Debugging at 2AM</span>
+          <span class="tag">CSS Wrestling</span>
+          <span class="tag">Coffee-Powered Logic</span>
+        </div>
+        <p><strong>References:</strong> Available if you bring snacks.</p>
+      </aside>
+
+      <article>
+        <h2>Not very Professional Biography</h2>
+        <p>
+          This is not a very professional biography. 
+        </p>
+      </article>
+    </section>
+
+    <section class="content-block">
+      <h2>Interactive Career Highlights (AJAX but fun)</h2>
+      <p>
+        Click the button to summon project highlights from a local JSON file using AJAX.
+      </p>
+      <button id="loadHighlights" class="btn">Summon Highlights</button>
+      <div id="highlightsOutput" class="live-output" aria-live="polite"></div>
+    </section>
+
+    <section class="references" id="references">
+      <h2>References</h2>
+      <p>
+        Bruh
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Personalised CV page <span id="year"></span></p>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/cv.js"></script>
+</body>
+</html>

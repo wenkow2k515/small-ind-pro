@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Web Fundamentals Quiz</title>
+  <link rel="icon" type="image/jpeg" href="assets/img/bruh.jpg" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <div id="siteHeaderMount"></div>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">Assessment</p>
+      <h1>HTML, CSS, JavaScript Quiz</h1>
+      <p>
+        Questions are loaded from a local JSON file using AJAX and randomised every time this page loads.
+        Pass mark: <strong>70%</strong>.
+      </p>
+      <p class="notice">Important: if you start answering and try to leave before submitting, the browser will warn you.</p>
+    </section>
+
+    <section class="quiz-shell" aria-live="polite">
+      <form id="quizForm"></form>
+      <button id="submitQuiz" class="btn">Submit Quiz</button>
+    </section>
+
+    <section id="resultPanel" class="results" hidden></section>
+    <section id="rewardPanel" class="reward" hidden></section>
+    <section class="history">
+      <h2>Attempt History (Local Storage)</h2>
+      <div id="attemptHistory"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Quiz module <span id="year"></span></p>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/quiz.js"></script>
+</body>
+</html>

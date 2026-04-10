@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Web Fundamentals Tutorial</title>
+  <link rel="icon" type="image/jpeg" href="assets/img/bruh.jpg" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <div id="siteHeaderMount"></div>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">Learning Path</p>
+      <h1>HTML, CSS, and JavaScript Fundamentals</h1>
+      <p>
+        This tutorial introduces the building blocks of modern web pages. You will learn structure with HTML,
+        visual styling with CSS, and behavior with JavaScript. Each section includes examples and a mini demo.
+      </p>
+    </section>
+
+    <section class="card-grid">
+      <article class="card" id="html-basics">
+        <h2>1) HTML: Structure and Semantics</h2>
+        <p>
+          HTML defines meaning. Semantic tags such as <code>&lt;header&gt;</code>, <code>&lt;main&gt;</code>, and
+          <code>&lt;article&gt;</code> improve accessibility and maintainability.
+        </p>
+        <pre><code>&lt;article class="post"&gt;
+  &lt;h2&gt;My First Post&lt;/h2&gt;
+  &lt;p&gt;Semantic HTML improves screen-reader support.&lt;/p&gt;
+&lt;/article&gt;</code></pre>
+
+        <h3>Interactive Demo: Create a Semantic Card</h3>
+        <div class="demo-box">
+          <label for="demoTitle">Card title</label>
+          <input id="demoTitle" type="text" placeholder="e.g. Learning Milestone" />
+          <label for="demoBody">Card summary</label>
+          <textarea id="demoBody" rows="3" placeholder="What did you build?"></textarea>
+          <button id="buildCardBtn" class="btn">Build HTML Card</button>
+          <div id="htmlOutput" class="live-output" aria-live="polite"></div>
+        </div>
+      </article>
+
+      <article class="card" id="css-basics">
+        <h2>2) CSS: Layout and Visual Identity</h2>
+        <p>
+          CSS controls typography, spacing, color, and responsive layout. Reusable classes and CSS variables help keep
+          a project consistent.
+        </p>
+        <pre><code>:root {
+  --brand: #0e7490;
+}
+.button {
+  background: var(--brand);
+  border-radius: 12px;
+  color: #fff;
+}</code></pre>
+
+        <h3>Interactive Demo: Style Playground</h3>
+        <div class="demo-box">
+          <label for="radiusRange">Corner roundness</label>
+          <input id="radiusRange" type="range" min="0" max="40" value="14" />
+          <label for="hueRange">Color hue</label>
+          <input id="hueRange" type="range" min="0" max="360" value="190" />
+          <div id="cssPreview" class="preview-chip">Preview Element</div>
+        </div>
+      </article>
+
+      <article class="card" id="js-basics">
+        <h2>3) JavaScript: Interactivity and Logic</h2>
+        <p>
+          JavaScript reacts to user events, updates the DOM, and connects to data using APIs. A typical flow is:
+          listen for an event, process data, then update the interface.
+        </p>
+        <pre><code>const button = document.querySelector("#increment");
+let count = 0;
+button.addEventListener("click", () =&gt; {
+  count += 1;
+  document.querySelector("#count").textContent = count;
+});</code></pre>
+
+        <h3>Interactive Demo: Event Counter</h3>
+        <div class="demo-box demo-counter">
+          <p>Button clicked: <strong id="clickCount">0</strong> times</p>
+          <button id="incrementBtn" class="btn">Click Me</button>
+          <button id="resetBtn" class="btn btn-outline">Reset</button>
+        </div>
+      </article>
+    </section>
+
+    <section class="cta-panel">
+      <h2>Ready to test your understanding?</h2>
+      <p>Move to the quiz page and complete a 10+ question challenge generated from the tutorial topics.</p>
+      <a class="btn btn-large" href="quiz.html">Go to Quiz Page</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>CodeLaunch tutorial project <span id="year"></span></p>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/tutorial.js"></script>
+</body>
+</html>

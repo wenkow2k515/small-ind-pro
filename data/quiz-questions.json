@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "question": "Which HTML element is best for the main page heading?",
+    "options": ["<h1>", "<header>", "<title>", "<strong>"],
+    "answerIndex": 0
+  },
+  {
+    "id": 2,
+    "question": "What is the primary purpose of CSS?",
+    "options": ["Store data", "Add logic", "Control presentation", "Compile JavaScript"],
+    "answerIndex": 2
+  },
+  {
+    "id": 3,
+    "question": "Which JavaScript method attaches an event handler to an element?",
+    "options": ["querySelector", "addEventListener", "appendChild", "setAttribute"],
+    "answerIndex": 1
+  },
+  {
+    "id": 4,
+    "question": "What does semantic HTML improve the most?",
+    "options": ["File size only", "Accessibility and structure", "Database speed", "Network latency"],
+    "answerIndex": 1
+  },
+  {
+    "id": 5,
+    "question": "Which CSS unit is relative to the root font size?",
+    "options": ["px", "em", "rem", "%"],
+    "answerIndex": 2
+  },
+  {
+    "id": 6,
+    "question": "What does the DOM represent in web development?",
+    "options": ["A design mockup", "A browser cache", "The document structure as objects", "A CSS framework"],
+    "answerIndex": 2
+  },
+  {
+    "id": 7,
+    "question": "Which API is commonly used in modern JavaScript for AJAX requests?",
+    "options": ["Storage API", "Fetch API", "Canvas API", "Web Audio API"],
+    "answerIndex": 1
+  },
+  {
+    "id": 8,
+    "question": "Which CSS property is used to create space inside an element border?",
+    "options": ["margin", "padding", "gap", "outline"],
+    "answerIndex": 1
+  },
+  {
+    "id": 9,
+    "question": "Which HTML5 element best represents a self-contained composition?",
+    "options": ["<span>", "<article>", "<b>", "<i>"],
+    "answerIndex": 1
+  },
+  {
+    "id": 10,
+    "question": "What does localStorage provide?",
+    "options": ["Server-side database", "Persistent key-value storage in browser", "CSS variable storage", "A replacement for HTML forms"],
+    "answerIndex": 1
+  },
+  {
+    "id": 11,
+    "question": "Which JavaScript keyword declares a block-scoped variable?",
+    "options": ["var", "const", "global", "scope"],
+    "answerIndex": 1
+  },
+  {
+    "id": 12,
+    "question": "What is the purpose of media queries in CSS?",
+    "options": ["Validate forms", "Adapt layout to device conditions", "Make API calls", "Compress images"],
+    "answerIndex": 1
+  }
+]
